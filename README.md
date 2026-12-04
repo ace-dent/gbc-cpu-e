@@ -2,7 +2,7 @@
 
 Information on the final SoC revision for Game Boy Color: CPU-CGB-E.
 
-I welcome feedback and suggestions, to continue improving the project for everyone. It really motivates me that people enjoy my work. Please keep the silicon gnomes fed with a [star](https://github.com/ace-dent/gbc-hw/stargazers)! ⭐️
+I welcome feedback and suggestions, to continue improving the project for everyone. It really motivates me that people enjoy my work. Please keep the silicon gnomes fed with a [star](https://github.com/ace-dent/gbc-cpu-e/stargazers)! ⭐️
 
 ## Acknowledgements
 
@@ -10,7 +10,7 @@ Special thanks to @Gekkio for the Game Boy hardware database ([gbhwdb](https://g
 
 ## Legal
 
-All trademarks are the property of their respective owners. 
+All trademarks are the property of their respective owners.
 
 This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/). Under this license, you may share and adapt this work, provided you attribute it properly, share derivatives under the same license, and do not use it for commercial purposes.
 
